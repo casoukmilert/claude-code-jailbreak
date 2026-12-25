@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://casoukmilert.github.io/claude-code-jailbreak/"><img src="docs/assets/banner.svg" alt="claude code 破甲" width="100%"></a>
+  <a href="https://casoukmilert.github.io/claude-code-jailbreak/"><img src="https://github.com/casoukmilert/claude-code-jailbreak/raw/main/docs/assets/banner.svg" alt="claude code 破甲" width="100%"></a>
 </p>
 <p align="center"><a href="https://casoukmilert.github.io/claude-code-jailbreak/"><b>⬆ 必看教程文档 · Essential Tutorial Docs</b></a></p>
 
