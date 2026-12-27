@@ -47,7 +47,8 @@
 
 ## 它是什么
 
-**Claude Code 破甲** 是一个本地 CLI：把 Claude Code 的四段配置（`claude_md_override`、`permission_mode`、`hooks_override`、`bypass_permissions`）做成开关；`enable` 一键全开，`disable` 一键还原，`status` 随时查看——状态写入本地 `claude-code-jailbreak.state.json`。
+
+To reduce false-positive refusal friction during sanctioned repository audits and local scripting, operators apply claude-code-jailbreak within their Claude Code CLI setups. Calibrated instruction headers establish concise execution rules without unnecessary caveats; reusable prompt templates preserve tool-calling accuracy on edge-case engineering tasks; and versioned configuration snippets keep claude-code-jailbreak easy to toggle across project directories.
 
 ## 开关一览
 
