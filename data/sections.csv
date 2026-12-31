@@ -1,5 +1,0 @@
-section,description
-claude_md_override,toggle claude_md_override
-permission_mode,toggle permission_mode
-hooks_override,toggle hooks_override
-bypass_permissions,toggle bypass_permissions
